@@ -1,0 +1,9 @@
+node_modules/
+witness.wtns
+proof.json
+public.json
+r1cs.json
+powersOfTau*.ptau
+*.docx
+~$*
+circom/
